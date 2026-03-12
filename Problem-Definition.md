@@ -23,3 +23,26 @@
 |18|What should be the time gap between releasing the balls?|Nearly 10 sec|Constraint|
 |19|Mechanism in throwing the ball? Automatic or manual?|Semi-Automatic|Objective|
 |20|What should be the ball type?|Marble|Objective|
+
+## IDENTIFYING CLIENT'S OBJECTIVES
+|Sl.No|Objective|
+|-----|-------------------------------------------------------|
+|1|Yes,it should be portable|Objective|
+|2|5 pin arrangement|Objective|
+|3|Smooth and level finish|Objective|
+|4|Attractive colors|Objective|
+|5|Semi-Automatic|Objective|
+|6|Marble|Objective|
+
+## IDENTIFY CONSTRAINTS
+|Sl.No|CONSTRAINTS|
+|-----|-------------------------------------------------------
+|1|It should hold 3 balls|Constraint|
+|2|Less than 100 cm|Constraint|
+|3|Less than 2000|Constraint|
+|4|3 mins|Constraint|
+|5|Less than 20 cm|Constraint|
+|6|Low maintenance|Constraint|
+|7|Nearly 10 sec|Constraint|
+
+## ESTABLISH FUNCTIONS

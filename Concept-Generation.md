@@ -44,3 +44,147 @@
 ![13fe32cf-56d4-44fb-9d81-7859024415ca](https://github.com/user-attachments/assets/00ffa7c3-de98-466f-81b6-4d15580b8973)
 # Design 4
 ![234f694e-792c-4982-871e-5c3c3ffe14df](https://github.com/user-attachments/assets/ea7bb2e2-4db2-44c7-8606-1c441992b44a)
+
+1
+ELECTRONICS:
+
+* Microcontroller (Arduino / control unit)
+
+* Infrared sensors (ball detection)
+
+* DC motors / Servo motors
+
+* Motor drivers
+
+* Limit switches
+
+* Power supply system
+
+* Control panel / push buttons
+
+* Wiring harness
+
+* Battery or adapter
+
+* Relay modules
+
+* LED indicator system
+
+* Electronic switches
+
+* Timer module
+
+* Buzzer / sound indicator
+
+* Mechanical:
+
+* Bowling lane frame structure
+
+* Lane surface (wooden or synthetic)
+
+* Pin holder rack
+
+* Pin resetting arm mechanism
+
+* Ball return channel
+
+* Conveyor / rolling track
+
+* Pulley system
+
+* Guide rails
+
+* Ball stopper gate
+
+* Support shafts
+
+* Bearings
+
+* Frame supports
+
+* Pin placement plate
+
+* Protective side walls
+
+LINKS AND WORKING PRINCIPLE
+
+https://youtu.be/EC1eqlpXFNo?si=-h14l9BDpynDRiQo
+
+WORKING PRINCIPLE:
+The homemade automatic bowling lane operates using a combination of sensors, motors, and mechanical mechanisms. When the player rolls the bowling ball down the lane, sensors detect the ball movement and send a signal to the control system. The ball hits the pins and knocks them down.
+
+After the throw, motors activate a pin-reset mechanism that lifts and repositions the pins back into their original arrangement. At the same time, the ball moves into a ball return channel where gravity or rollers guide it back to the player.
+
+This system combines simple electronics and mechanical components to automate the bowling process, allowing continuous play without manually resetting the pins.
+
+2.ELECTRONICS:
+None (The system operates using a purely mechanical design without electronic components.)
+
+Mechanical:
+
+* 3D printed bowling lane
+
+* Mini bowling pins
+
+* Ball launching ramp
+
+* Pin holder frame
+
+* Pin reset mechanism
+
+* Ball return channel
+
+* Guide rails
+
+* Support shafts
+
+* Bearings or smooth rollers
+
+* Base frame structure
+
+LINKS AND WORKING PRINCIPLE
+
+https://youtube.com/shorts/0i3lUmBggt8?si=CbDCBz0s4KFUhrUl
+
+WORKING PRINCIPLE:
+The miniature bowling game works using a simple mechanical design. The lane and structural components are 3D printed to create a compact bowling setup. The player rolls a small ball down the lane toward the pins.
+
+When the ball hits the pins, they fall similar to a real bowling game. The pins are held in a frame that allows them to be easily repositioned. After each roll, the pins can be reset mechanically, and the ball returns through a small return channel to the starting point.
+
+The system demonstrates a simple mechanical mechanism that recreates the bowling experience in a miniature form without the use of electronic components.
+
+3.ELECTRONICS:
+None (The system operates using a purely mechanical design without electronic components.)
+
+Mechanical:
+
+* 3D printed bowling lane
+
+* Mini bowling pins
+
+* Ball launching ramp
+
+* Pin holder frame
+
+* Pin reset mechanism
+
+* Ball return channel
+
+* Guide rails
+
+* Support shafts
+
+* Bearings or smooth rollers
+
+* Base frame structure
+
+* LINKS AND WORKING PRINCIPLE
+
+https://youtube.com/shorts/0i3lUmBggt8?si=CbDCBz0s4KFUhrUl
+
+WORKING PRINCIPLE:
+The miniature bowling game works using a simple mechanical design. The lane and structural components are 3D printed to create a compact bowling setup. The player rolls a small ball down the lane toward the pins.
+
+When the ball hits the pins, they fall similar to a real bowling game. The pins are held in a frame that allows them to be easily repositioned. After each roll, the pins can be reset mechanically, and the ball returns through a small return channel to the starting point.
+
+The system demonstrates a simple mechanical mechanism that recreates the bowling experience in a miniature form without the use of electronic components.

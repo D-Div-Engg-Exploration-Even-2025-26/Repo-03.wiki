@@ -45,6 +45,7 @@
 # Design 4
 ![234f694e-792c-4982-871e-5c3c3ffe14df](https://github.com/user-attachments/assets/ea7bb2e2-4db2-44c7-8606-1c441992b44a)
 
+# PERTINENT INFORMATION
 1
 ELECTRONICS:
 

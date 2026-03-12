@@ -29,3 +29,18 @@
 # MORPHOLOGICAL CHART
 |Sl.No|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
+|1|Ball Storage system|Ball rack|Ball tray|Tube holder|Conveyor holder|
+|2|Ball release|Lever release|Solenoid shooter|Spring release|Motor controlled release|
+|3|Pin Striking action|Rolling ball|Mechanical striker|Swing arm|Pneumatic push|
+|4|Pin resetting system|Cam and follower|Lead screw mechanism|Motor lift frame|Gear mechanism|
+|5|Ball return system|Sloped return ramp|Conveyor return|Roller path|Spiral return path|
+
+#Generated Concepts
+# Design 1
+![34fd19ae-0774-4f67-a042-6e5b8a524ad9](https://github.com/user-attachments/assets/9c4fbbde-b686-4b61-a913-6128d1534e75)
+# Design 2
+![6e8863a9-2f76-408d-9e9f-ac0b4f613bfb](https://github.com/user-attachments/assets/dcc8944a-451e-486e-8085-ae483ad90922)
+# Design 3
+![13fe32cf-56d4-44fb-9d81-7859024415ca](https://github.com/user-attachments/assets/00ffa7c3-de98-466f-81b6-4d15580b8973)
+# Design 4
+![234f694e-792c-4982-871e-5c3c3ffe14df](https://github.com/user-attachments/assets/ea7bb2e2-4db2-44c7-8606-1c441992b44a)

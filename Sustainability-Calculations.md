@@ -1,4 +1,15 @@
 # Calculations:
+## Embodied Energy Analysis
+
+| Consumables | Quantity | Length (m) | Width (m) | Thickness (m) | Weight (kg) | Volume (m³) | Unit Embodied Energy (MJ/m³) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material |
+|------------|----------|------------|-----------|---------------|-------------|-------------|------------------------------|---------------------------|-----------------------------------------|-------------------|
+| Acrylic Sheet | 1 | 0.8 | 0.35 | 0.003 | 0.0504 | 0.00084 | 21.8 × 10³ | 18.312| 36% | Recycled Plastic |
+| Foam Board | 1 | 0.50 | 0.30 | 0.008 | - | 0.0012 | 21.8 × 10³ | 2.13 | 37.5% | Corkboard |
+| Nylon Rod | 3 | 0.06 | 0.015 | - | - | 0.00027 | 2.88 × 10⁵ | 77.63 | 25% | Aluminum |
+| Nut | 40 | - | 0.003 | - | 0.22 | 2.36 × 10⁻⁵ | 2.36 × 10⁵ | 22.70 | 66.6% | Stainless Steel |
+| Bolt | 15 | 0.10 | 0.003 | - | 0.25 | 4.51 × 10⁻⁴ | 2.36 × 10⁵ | 6.60 | 66.6% | Stainless Steel |
+| **Total** |  |  |  |  |  |  |  | **108.86** | **34%** | Mixed Alternatives |
+
 
 # Justification for Material Selection
 
@@ -20,8 +31,6 @@ The rubber belt serves as the motion transmission element within the mechanism. 
 ## Nuts and Bolts
 Nuts and bolts were used as fastening elements to securely connect different parts of the assembly. They allow easy assembly, maintenance, and disassembly while providing strong and reusable connections.
 
-## 3D-Printed PLA Balls
-The balls were manufactured using PLA through 3D printing technology. PLA was selected because it is lightweight, cost-effective, and well-suited for rapid prototyping. Additionally, PLA is derived from renewable resources and offers better environmental sustainability compared to many conventional plastics.
 
 # Sustainability Considerations
 
